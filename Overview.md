@@ -23,7 +23,7 @@ In order to make asbplayer's feature-set as widely available as possible, asbpla
 Below are reasons to use asbplayer:
 
 - You want a way to create high-quality flashcards out of video and subtitle sources.
-- You want a way to watch videos with text-selectabble subtitles. Most people use asbplayer to create flashcards but you don't need to use this feature if you don't want to.
+- You want a way to watch videos with text-selectable subtitles. Most people use asbplayer to create flashcards but you don't need to use this feature if you don't want to.
 - The video sources you are using are obscure and not supported by other similar tools.
 - You are somewhat tools-savvy. In addition to learning how to use asbplayer you will most likely need to combine it with other tools (like a dictionary application/extension) to achieve a complete language-learning toolset.
 - You want to use your own tools. In most cases, asbplayer does not force you to use a specific toolset. Currently, the only exception is Anki in the case of flashcard creation - however, Anki is already considered to be the de-facto flashcard tool.
